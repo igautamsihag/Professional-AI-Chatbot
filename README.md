@@ -5,6 +5,11 @@ People often struggle to present information clearly in resumes. Also, recruiter
 to find relevant information. Therefore, I created an AI chatbot that allows the recruiter to talk with lLM model about my 
 professional background, skills and experience. 
 
+## Usage 
+
+Users can access this chatbot by visiting contact page on my Portfolio website. 
+Here is the link: https://gautamsihag.vercel.app
+
 ## Architecture 
 
 <img width="940" height="407" alt="Untitled" src="https://github.com/user-attachments/assets/de745be3-7e54-4e6c-80f7-c900807a7bb2" />
